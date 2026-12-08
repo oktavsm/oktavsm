@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://oktaavsm.xyz"><img src="https://oktaavsm.bccdev.id/readme/header.svg?t=1796698582" width="100%" alt="Oktavianus Samuel Minarto, From Code to Infrastructure" /></a>
+<a href="https://oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme/header.svg?t=1796700692" width="100%" alt="Oktavianus Samuel Minarto, From Code to Infrastructure" /></a>
 
 <p>
   <a href="https://oktaavsm.xyz"><b>Portfolio</b> (oktaavsm.xyz)</a> &nbsp;/&nbsp;
-  <a href="https://oktaavsm.bccdev.id"><b>Playground</b> (oktaavsm.bccdev.id)</a> &nbsp;/&nbsp;
+  <a href="https://pg.oktaavsm.xyz"><b>Playground</b> (pg.oktaavsm.xyz)</a> &nbsp;/&nbsp;
   <a href="https://linkedin.com/in/oktaavsm"><b>LinkedIn</b></a> &nbsp;/&nbsp;
   <a href="mailto:oktaavsm@student.ub.ac.id"><b>Email</b></a>
 </p>
@@ -40,7 +40,7 @@ My work started in programming and Android development, then grew into understan
 - **[Titip.in](https://github.com/titip-in/titip-in-web):** Android and web marketplace for personal shoppers (jastip) and preloved items, powered by Laravel 13, PostgreSQL 16 (`pgvector`), Redis 7, and Gemini embedding semantic search ([web frontend](https://github.com/titip-in/titip-in-web-fe), [Android client](https://github.com/titip-in/titip-in-fe)).
 - **[WasteNot](https://github.com/waste-not-app/waste-not-android):** AI-assisted 3R household waste-tracking Android application (Kotlin, Jetpack Compose, offline sync) backed by a [Go/Fiber REST API](https://github.com/waste-not-app/waste-not-backend) and private YOLO + Gemini [AI workers](https://github.com/waste-not-app/waste-not-ai).
 - **[Personal Portfolio Infrastructure](https://github.com/oktavsm/personal-porto)** ([oktaavsm.xyz](https://oktaavsm.xyz)): Full-stack CMS monorepo (React, Fastify, PostgreSQL, Nginx) with GitHub Actions container builds, blue-green frontend deploys, and a live portfolio context API.
-- **[Live Telemetry Playground](https://oktaavsm.bccdev.id):** Self-hosted experimentation sandbox on `pg-bcc` running Docker, Nginx, and a Node.js backend serving live weather, audio previews, and every telemetry SVG below.
+- **[Live Telemetry Playground](https://pg.oktaavsm.xyz):** Self-hosted experimentation sandbox running Docker, Nginx, Let's Encrypt SSL, and a Node.js backend serving live weather, audio previews, and every telemetry SVG below.
 
 ---
 
@@ -58,13 +58,15 @@ My work started in programming and Android development, then grew into understan
 
 <div align="center">
 
-<a href="https://oktaavsm.bccdev.id"><img src="https://oktaavsm.bccdev.id/readme.svg?t=1796698582" width="100%" alt="Live playground telemetry from oktaavsm.bccdev.id" /></a>
+<a href="https://pg.oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme.svg?t=1796700692" width="100%" alt="Live playground telemetry from pg.oktaavsm.xyz" /></a>
 
-<img src="https://oktaavsm.bccdev.id/readme/cards/activity.svg?t=1796698582" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/trophies.svg?t=1796700692" width="100%" alt="GitHub milestones: contributions, commits, repositories, PRs, languages, and longest streak" />
 
-<img src="https://oktaavsm.bccdev.id/readme/cards/languages.svg?t=1796698582" width="49%" alt="Weighted languages across public repositories" />
-<img src="https://oktaavsm.bccdev.id/readme/cards/repos.svg?t=1796698582" width="49%" alt="Recently pushed repositories" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/activity.svg?t=1796700692" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
 
-<sub>Rendered on my own VM (<a href="https://oktaavsm.bccdev.id">oktaavsm.bccdev.id</a>), updated automatically via GitHub Actions.</sub>
+<img src="https://pg.oktaavsm.xyz/readme/cards/languages.svg?t=1796700692" width="49%" alt="Weighted languages across public repositories" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/repos.svg?t=1796700692" width="49%" alt="Recently pushed repositories" />
+
+<sub>Rendered on my own server (<a href="https://pg.oktaavsm.xyz">pg.oktaavsm.xyz</a>), updated automatically via GitHub Actions.</sub>
 
 </div>
