@@ -1,70 +1,70 @@
 <div align="center">
 
-<a href="https://muelsm.site"><img src="https://oktaavsm.bccdev.id/readme/header.svg?t=1795588684" width="100%" alt="Hi, I'm Okta. Android engineering, agy-tern native Tern frontend, and self-hosted infra" /></a>
-
-<a href="https://muelsm.site"><img src="https://oktaavsm.bccdev.id/readme.svg?t=1796688513" width="100%" alt="Okta live telemetry card: Malang weather, audio playback, daily note, and daily roast" /></a>
-
-<sub>Tern Dark / OMP design system · live cards rendered on my own VM</sub>
-
-</div>
-
-### about
-
-- Building Android apps in **Kotlin** and **Jetpack Compose**, mostly for university and Dicoding tracks
-- Developing **[agy-tern](https://github.com/oktavsm/agy-tern)**, a native Tern Surface Protocol (TSP) terminal frontend for `agy` over ACP
-- Writing backends and automation tooling in TypeScript (Bun / Node.js), Python, and Laravel
-- Running my own VM (`pg-bcc`): Docker, nginx, n8n, telemetry APIs, and every SVG card on this page
-- Up for collaborating on Android apps, terminal UIs, or backend tooling
+<a href="https://oktaavsm.xyz"><img src="https://oktaavsm.bccdev.id/readme/header.svg?t=1796698582" width="100%" alt="Oktavianus Samuel Minarto, From Code to Infrastructure" /></a>
 
 <p>
-  <a href="https://muelsm.site"><img src="https://img.shields.io/badge/website-muelsm.site-21242c?style=flat-square&labelColor=0f1216&logo=googlechrome&logoColor=00b4ff" alt="website" /></a>
-  <a href="https://github.com/oktavsm/agy-tern"><img src="https://img.shields.io/badge/project-agy--tern-21242c?style=flat-square&labelColor=0f1216&logo=gnometerminal&logoColor=00b4ff" alt="agy-tern" /></a>
-  <a href="https://linkedin.com/in/oktaavsm"><img src="https://img.shields.io/badge/linkedin-oktaavsm-21242c?style=flat-square&labelColor=0f1216&logo=linkedin&logoColor=00b4ff" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/oktaavsm"><img src="https://img.shields.io/badge/instagram-oktaavsm-21242c?style=flat-square&labelColor=0f1216&logo=instagram&logoColor=00b4ff" alt="Instagram" /></a>
-  <a href="mailto:oktaavsm@student.ub.ac.id"><img src="https://img.shields.io/badge/email-oktaavsm@student.ub.ac.id-21242c?style=flat-square&labelColor=0f1216&logo=gmail&logoColor=00b4ff" alt="email" /></a>
+  <a href="https://oktaavsm.xyz"><b>Portfolio</b> (oktaavsm.xyz)</a> &nbsp;/&nbsp;
+  <a href="https://oktaavsm.bccdev.id"><b>Playground</b> (oktaavsm.bccdev.id)</a> &nbsp;/&nbsp;
+  <a href="https://linkedin.com/in/oktaavsm"><b>LinkedIn</b></a> &nbsp;/&nbsp;
+  <a href="mailto:oktaavsm@student.ub.ac.id"><b>Email</b></a>
 </p>
-
-### stack
-
-<table>
-  <tr>
-    <td><sub><b>mobile</b></sub></td>
-    <td><img src="https://oktaavsm.bccdev.id/readme/stack-mobile.svg?t=1795588684" height="40" alt="Kotlin, Java, Android Studio, Gradle, Firebase" /></td>
-  </tr>
-  <tr>
-    <td><sub><b>backend</b></sub></td>
-    <td><img src="https://oktaavsm.bccdev.id/readme/stack-backend.svg?t=1795588684" height="40" alt="Node.js, TypeScript, JavaScript, Python, Express, Laravel, MySQL, PostgreSQL" /></td>
-  </tr>
-  <tr>
-    <td><sub><b>infra</b></sub></td>
-    <td><img src="https://oktaavsm.bccdev.id/readme/stack-infra.svg?t=1795588684" height="40" alt="Docker, nginx, Linux, Bash, AWS, Google Cloud, GitHub Actions, Grafana" /></td>
-  </tr>
-  <tr>
-    <td><sub><b>tools</b></sub></td>
-    <td><img src="https://oktaavsm.bccdev.id/readme/stack-tools.svg?t=1795588684" height="40" alt="C++, C, OpenCV, scikit-learn, LaTeX, Figma, Git, Postman, Selenium" /></td>
-  </tr>
-</table>
-
-### github telemetry
-
-<div align="center">
-
-<img src="https://oktaavsm.bccdev.id/readme/cards/trophies.svg?t=1796688513" width="100%" alt="GitHub milestones: contributions, commits, repositories, PRs, polyglot, streak" />
-
-<img src="https://oktaavsm.bccdev.id/readme/cards/activity.svg?t=1796688513" width="100%" alt="Contribution heatmap, streaks, commits and pull requests over the last 12 months" />
-
-<img src="https://oktaavsm.bccdev.id/readme/cards/languages.svg?t=1796688513" width="49%" alt="Most used languages across my repositories" />
-<img src="https://oktaavsm.bccdev.id/readme/cards/repos.svg?t=1796688513" width="49%" alt="Recently pushed repositories" />
 
 </div>
 
-### daily digest
+---
 
-<a href="https://oktaavsm.bccdev.id/todays"><img src="https://oktaavsm.bccdev.id/todays/digest.svg?t=1796688513" alt="Daily digest: Hacker News top stories and Android concepts" /></a>
+### About
+
+Informatics undergraduate at Universitas Brawijaya focused on **Software Engineering**, **Cloud & DevOps**, and **Network Infrastructure**.
+
+My work started in programming and Android development, then grew into understanding the full lifecycle behind a running system: how applications are built, deployed, connected across networks, observed, and maintained over time. I prefer building practical, reliable software while understanding the infrastructure decisions that keep it running.
+
+---
+
+### Focus Areas
+
+| Area | Scope |
+| :--- | :--- |
+| **Software Engineering** | Full-stack web, Android, backend APIs, terminal developer tooling |
+| **Cloud & DevOps** | Containers, Kubernetes, CI/CD pipelines, blue-green deploys, MLOps |
+| **Network Infrastructure** | Routing, switching, Linux networking, server connectivity |
+| **AI & Automation** | Self-hosted services, workflow orchestration, applied AI integration |
+
+---
+
+### Selected Projects
+
+- **[Predictive Autoscaling MLOps](https://github.com/oktavsm/predictive-autoscaling-mlops):** Proactive Kubernetes (K3s) Horizontal Pod Autoscaling platform forecasting incoming traffic 60 seconds ahead for containerized PHP-FPM workloads, built with FastAPI, MLflow, DVC, Prometheus, Grafana, and PSI drift monitoring.
+- **[n8n Personal Assistant](https://github.com/oktavsm/n8n-personal-assistant):** Actively maintained, self-hosted multi-workflow automation stack running on Docker Compose, n8n, PostgreSQL 16, WhatsApp (Evolution API), and Gemini for daily agendas, academic monitoring, and voice-note workflows.
+- **[agy-tern](https://github.com/oktavsm/agy-tern):** Open-source native Tern Surface Protocol (TSP) terminal frontend for the official Antigravity CLI over ACP, built with TypeScript and Bun (~72 MB steady RSS, native inline diffs, and one-time approvals).
+- **[Titip.in](https://github.com/titip-in/titip-in-web):** Android and web marketplace for personal shoppers (jastip) and preloved items, powered by Laravel 13, PostgreSQL 16 (`pgvector`), Redis 7, and Gemini embedding semantic search ([web frontend](https://github.com/titip-in/titip-in-web-fe), [Android client](https://github.com/titip-in/titip-in-fe)).
+- **[WasteNot](https://github.com/waste-not-app/waste-not-android):** AI-assisted 3R household waste-tracking Android application (Kotlin, Jetpack Compose, offline sync) backed by a [Go/Fiber REST API](https://github.com/waste-not-app/waste-not-backend) and private YOLO + Gemini [AI workers](https://github.com/waste-not-app/waste-not-ai).
+- **[Personal Portfolio Infrastructure](https://github.com/oktavsm/personal-porto)** ([oktaavsm.xyz](https://oktaavsm.xyz)): Full-stack CMS monorepo (React, Fastify, PostgreSQL, Nginx) with GitHub Actions container builds, blue-green frontend deploys, and a live portfolio context API.
+- **[Live Telemetry Playground](https://oktaavsm.bccdev.id):** Self-hosted experimentation sandbox on `pg-bcc` running Docker, Nginx, and a Node.js backend serving live weather, audio previews, and every telemetry SVG below.
+
+---
+
+### Experience & Recognition
+
+- **Uniflow:** Software engineering and systems development experience.
+- **Information Centric Networking (ICN) Laboratory, FILKOM UB:** Education Division Member; supporting network infrastructure, practical courses, technical mentoring, and lab module maintenance.
+- **Faculty of Computer Science, Universitas Brawijaya:** Laboratory Teaching Assistant for Programming Fundamentals, Operating Systems, and Introduction to Computer Networks.
+
+*Supporting recognition:* TELADAN Scholar (Tanoto Foundation), IDCamp Expert graduate in the AI Android Developer path, Cisco Networking Academy & SOI Asia networking coursework, and international learning and leadership programs.
+
+---
+
+### Live Telemetry
 
 <div align="center">
-<br>
-<img src="https://komarev.com/ghpvc/?username=oktavsm&style=flat-square&color=00b4ff&label=profile+views" alt="profile views" />
-<br>
-<sub>every card on this page is generated on my own server in Tern Dark palette</sub>
+
+<a href="https://oktaavsm.bccdev.id"><img src="https://oktaavsm.bccdev.id/readme.svg?t=1796698582" width="100%" alt="Live playground telemetry from oktaavsm.bccdev.id" /></a>
+
+<img src="https://oktaavsm.bccdev.id/readme/cards/activity.svg?t=1796698582" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
+
+<img src="https://oktaavsm.bccdev.id/readme/cards/languages.svg?t=1796698582" width="49%" alt="Weighted languages across public repositories" />
+<img src="https://oktaavsm.bccdev.id/readme/cards/repos.svg?t=1796698582" width="49%" alt="Recently pushed repositories" />
+
+<sub>Rendered on my own VM (<a href="https://oktaavsm.bccdev.id">oktaavsm.bccdev.id</a>), updated automatically via GitHub Actions.</sub>
+
 </div>
