@@ -9,18 +9,18 @@
   <a href="mailto:oktaavsm@student.ub.ac.id"><b>Email</b></a>
 </p>
 
-<a href="https://pg.oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme.svg?t=1796769872" width="100%" alt="Live playground telemetry from pg.oktaavsm.xyz" /></a>
+<a href="https://pg.oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme.svg?t=1796800679" width="100%" alt="Live playground telemetry from pg.oktaavsm.xyz" /></a>
 
 <a href="https://oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme/focus.svg?t=1796700959" width="100%" alt="Focus pillars: Software Engineering, Cloud and DevOps, Network Infrastructure, AI and Automation" /></a>
 
 <a href="https://github.com/oktavsm?tab=repositories"><img src="https://pg.oktaavsm.xyz/readme/projects.svg?t=1796700959" width="100%" alt="Selected engineering systems: predictive-autoscaling-mlops, n8n-personal-assistant, agy-tern, Titip.in, WasteNot, personal-porto" /></a>
 
-<img src="https://pg.oktaavsm.xyz/readme/cards/trophies.svg?t=1796769872" width="100%" alt="GitHub milestones: contributions, commits, repositories, PRs, languages, and longest streak" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/trophies.svg?t=1796800679" width="100%" alt="GitHub milestones: contributions, commits, repositories, PRs, languages, and longest streak" />
 
-<img src="https://pg.oktaavsm.xyz/readme/cards/activity.svg?t=1796769872" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/activity.svg?t=1796800679" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
 
-<img src="https://pg.oktaavsm.xyz/readme/cards/languages.svg?t=1796769872" width="49%" alt="Weighted languages across public repositories" />
-<img src="https://pg.oktaavsm.xyz/readme/cards/repos.svg?t=1796769872" width="49%" alt="Recently pushed repositories" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/languages.svg?t=1796800679" width="49%" alt="Weighted languages across public repositories" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/repos.svg?t=1796800679" width="49%" alt="Recently pushed repositories" />
 
 <br />
 
