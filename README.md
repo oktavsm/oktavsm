@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme/header.svg?t=1797235000" width="100%" alt="Oktavianus Samuel Minarto, From Code to Infrastructure" /></a>
+<a href="https://oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme/cards/homelab.svg?t=1797235625" width="100%" alt="Hey, I am Okta. From code to infrastructure. Live Malang weather, recently played track, and 2U homelab rack." /></a>
 
 <p>
   <a href="https://oktaavsm.xyz">Portfolio</a> &nbsp;&nbsp;
@@ -9,40 +9,31 @@
   <a href="mailto:oktaavsm@student.ub.ac.id">Email</a>
 </p>
 
-<img src="https://pg.oktaavsm.xyz/readme/stack.svg?t=1797235000" width="100%" alt="Animated tech stack from code to infrastructure" />
+<img src="https://pg.oktaavsm.xyz/readme/containers.svg?t=1797235625" width="100%" alt="Physics-dropped tech stack: Docker, Kubernetes, Linux, Nginx, Go, Kotlin, TypeScript, Python, PostgreSQL, Redis, Prometheus, Grafana, Laravel, React, Bun, MLflow, n8n, and GitHub Actions" />
 
-<a href="https://pg.oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme.svg?t=1797235000" width="100%" alt="Malang weather, recently played track, note, and roast" /></a>
-
-<a href="https://github.com/oktavsm?tab=repositories"><img src="https://pg.oktaavsm.xyz/readme/projects.svg?t=1797235000" width="100%" alt="Selected systems: predictive-autoscaling-mlops, n8n-personal-assistant, agy-tern, Titip.in, WasteNot, personal-porto" /></a>
-
-<img src="https://pg.oktaavsm.xyz/readme/cards/activity.svg?t=1797235000" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
-
-<img src="https://pg.oktaavsm.xyz/readme/cards/languages.svg?t=1797235000" width="49%" alt="Weighted languages across public repositories" />
-<img src="https://pg.oktaavsm.xyz/readme/cards/repos.svg?t=1797235000" width="49%" alt="Recently pushed repositories" />
+<a href="https://pg.oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme/cards/heatmap.svg?t=1797235625" width="100%" alt="12-month GitHub contribution heatmap, daily note, and roast" /></a>
 
 </div>
 
 <br />
 
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[predictive-autoscaling-mlops](https://github.com/oktavsm/predictive-autoscaling-mlops)** | Proactive K3s HPA forecasting PHP-FPM traffic 60s ahead | K3s, FastAPI, MLflow, Prometheus |
+| **[n8n-personal-assistant](https://github.com/oktavsm/n8n-personal-assistant)** | Self-hosted WhatsApp and Gemini workflow automation | Docker Compose, n8n, PostgreSQL |
+| **[agy-tern](https://github.com/oktavsm/agy-tern)** | Native Tern Surface Protocol frontend for Antigravity CLI (~72 MB RSS) | TypeScript, Bun, ACP |
+| **[Titip.in](https://github.com/titip-in/titip-in-web)** | Android and web marketplace for jastip and preloved items ([web](https://github.com/titip-in/titip-in-web-fe), [Android](https://github.com/titip-in/titip-in-fe)) | Laravel 13, pgvector, Redis, Kotlin |
+| **[WasteNot](https://github.com/waste-not-app/waste-not-android)** | AI 3R waste-tracking Android app ([API](https://github.com/waste-not-app/waste-not-backend), [AI](https://github.com/waste-not-app/waste-not-ai)) | Kotlin Compose, Go Fiber, YOLO |
+| **[personal-porto](https://github.com/oktavsm/personal-porto)** | Full-stack CMS powering [oktaavsm.xyz](https://oktaavsm.xyz) with blue-green CI | React, Fastify, PostgreSQL, Nginx |
+
 <details>
-<summary>More details and links</summary>
+<summary>Background and recognition</summary>
 
 <br />
 
-Informatics undergraduate at Universitas Brawijaya working across software engineering, cloud and DevOps, and network infrastructure.
-
-**Repositories**
-- [predictive-autoscaling-mlops](https://github.com/oktavsm/predictive-autoscaling-mlops) (K3s, FastAPI, MLflow, DVC, Prometheus, Grafana)
-- [n8n-personal-assistant](https://github.com/oktavsm/n8n-personal-assistant) (Docker Compose, n8n, PostgreSQL 16, WhatsApp, Gemini)
-- [agy-tern](https://github.com/oktavsm/agy-tern) (TypeScript, Bun, Tern Surface Protocol, ACP)
-- [Titip.in](https://github.com/titip-in/titip-in-web) ([web](https://github.com/titip-in/titip-in-web-fe), [Android](https://github.com/titip-in/titip-in-fe)) (Laravel 13, PostgreSQL pgvector, Redis 7, Kotlin)
-- [WasteNot](https://github.com/waste-not-app/waste-not-android) ([API](https://github.com/waste-not-app/waste-not-backend), [AI](https://github.com/waste-not-app/waste-not-ai)) (Kotlin, Compose, Go, Fiber, YOLO, Gemini)
-- [personal-porto](https://github.com/oktavsm/personal-porto) ([oktaavsm.xyz](https://oktaavsm.xyz)) (React, Fastify, PostgreSQL, Nginx, blue-green CI)
-- [Live Playground](https://pg.oktaavsm.xyz) (Docker, Nginx, Let's Encrypt, ListenBrainz, Node.js)
-
-**Experience**
-- Information Centric Networking Laboratory, FILKOM UB (Education Division)
+- Information Centric Networking (ICN) Laboratory, FILKOM UB (Education Division)
 - Laboratory Teaching Assistant, FILKOM UB (Programming Fundamentals, Operating Systems, Computer Networks)
 - TELADAN Scholar (Tanoto Foundation), IDCamp Expert graduate (AI Android Developer), Cisco Networking Academy and SOI Asia
+- Live sandbox and SVG renderer running directly on my own server at [pg.oktaavsm.xyz](https://pg.oktaavsm.xyz)
 
 </details>

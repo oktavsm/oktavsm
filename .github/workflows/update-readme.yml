@@ -19,6 +19,8 @@ jobs:
         run: |
           TIMESTAMP=$(date +%s)
           sed -i "s|readme\.svg?t=[0-9]*|readme.svg?t=${TIMESTAMP}|g" README.md
+          sed -i "s|homelab\.svg?t=[0-9]*|homelab.svg?t=${TIMESTAMP}|g" README.md
+          sed -i "s|heatmap\.svg?t=[0-9]*|heatmap.svg?t=${TIMESTAMP}|g" README.md
           sed -i "s|digest\.svg?t=[0-9]*|digest.svg?t=${TIMESTAMP}|g" README.md
           sed -i "s|trophies\.svg?t=[0-9]*|trophies.svg?t=${TIMESTAMP}|g" README.md
           sed -i "s|activity\.svg?t=[0-9]*|activity.svg?t=${TIMESTAMP}|g" README.md
