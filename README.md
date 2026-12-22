@@ -20,6 +20,8 @@
 <img src="https://pg.oktaavsm.xyz/readme/cards/languages.svg?t=1797914669" width="49%" alt="Weighted languages across public repositories" />
 <img src="https://pg.oktaavsm.xyz/readme/cards/repos.svg?t=1797914669" width="49%" alt="Recently pushed repositories" />
 
+<a href="https://git-wrapped.com/profiles/oktavsm"><img src="https://git-wrapped.com/api/github/wrapped-card?username=oktavsm&theme=0" width="100%" alt="My 2026 GitHub Wrapped" /></a>
+
 </div>
 
 <br />
