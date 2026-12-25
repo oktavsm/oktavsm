@@ -11,14 +11,14 @@
 
 <img src="https://pg.oktaavsm.xyz/readme/stack.svg?t=1797235798" width="100%" alt="Animated tech stack from code to infrastructure" />
 
-<a href="https://pg.oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme.svg?t=1798183444" width="100%" alt="Malang weather, recently played track, note, and roast" /></a>
+<a href="https://pg.oktaavsm.xyz"><img src="https://pg.oktaavsm.xyz/readme.svg?t=1798211960" width="100%" alt="Malang weather, recently played track, note, and roast" /></a>
 
 <a href="https://github.com/oktavsm?tab=repositories"><img src="https://pg.oktaavsm.xyz/readme/projects.svg?t=1797235798" width="100%" alt="Selected systems: predictive-autoscaling-mlops, n8n-personal-assistant, agy-tern, Titip.in, WasteNot, personal-porto" /></a>
 
-<img src="https://pg.oktaavsm.xyz/readme/cards/activity.svg?t=1798183444" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/activity.svg?t=1798211960" width="100%" alt="12-month GitHub contribution heatmap, streaks, commits, and pull requests" />
 
-<img src="https://pg.oktaavsm.xyz/readme/cards/languages.svg?t=1798183444" width="49%" alt="Weighted languages across public repositories" />
-<img src="https://pg.oktaavsm.xyz/readme/cards/repos.svg?t=1798183444" width="49%" alt="Recently pushed repositories" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/languages.svg?t=1798211960" width="49%" alt="Weighted languages across public repositories" />
+<img src="https://pg.oktaavsm.xyz/readme/cards/repos.svg?t=1798211960" width="49%" alt="Recently pushed repositories" />
 
 <a href="https://git-wrapped.com/profiles/oktavsm"><img src="https://git-wrapped.com/api/github/wrapped-card?username=oktavsm&theme=0" width="100%" alt="My 2026 GitHub Wrapped" /></a>
 
